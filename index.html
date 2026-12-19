@@ -1,0 +1,357 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>CodeCraft</title>
+<meta name="claude:search" content="Arabic (RTL) landing page for CodeCraft, a software solutions studio. Shows the neon blue CodeCraft logo, five service sections (web, mobile apps, custom software, UI/UX, e-commerce), a four-step work process, and a contact form that continues on WhatsApp. Light and dark themes. Similar to a software agency website.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="CodeCraft حلول برمجية: تطوير مواقع وتطبيقات موبايل وبرمجيات مخصصة وتصميم UI/UX ومتاجر إلكترونية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout concept: the supplied neon-blue badge anchors the hero; each service gets its own full-width section with a feature panel, alternating sides; a four-step process replaces the portfolio; contact hands off to WhatsApp. */
+:root {
+  --bg: #f2f6fb;
+  --surface: #ffffff;
+  --ink: #0a1626;
+  --muted: #51627a;
+  --line: #d5dfec;
+  --accent: #0b63d8;
+  --on-accent: #ffffff;
+  --tint: #e0ecfc;
+  --glow: rgba(47, 160, 255, 0.35);
+  --f-display: 'Space Grotesk', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --f-body: 'IBM Plex Sans Arabic', Inter, system-ui, sans-serif;
+  --f-mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #060d1b; --surface: #0d192d; --ink: #e8f0fb; --muted: #94a8c4;
+    --line: #1b2d47; --accent: #35b6ff; --on-accent: #03162a; --tint: #0f2745;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #060d1b; --surface: #0d192d; --ink: #e8f0fb; --muted: #94a8c4;
+  --line: #1b2d47; --accent: #35b6ff; --on-accent: #03162a; --tint: #0f2745;
+  color-scheme: dark;
+}
+body { background: var(--bg); color: var(--ink); font-family: var(--f-body); line-height: 1.7; font-size: 16px; }
+*, *::before, *::after { box-sizing: border-box; }
+.page { min-height: 100vh; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--f-display); line-height: 1.25; margin: 0; text-wrap: balance; }
+p { margin: 0; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+/* nav */
+.nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 14px; }
+.logo { display: inline-flex; align-items: center; gap: 10px; font-family: var(--f-display); font-weight: 700; font-size: 1.2rem; text-decoration: none; direction: ltr; }
+.logo img { width: 40px; height: 40px; border-radius: 50%; display: block; }
+.nav-links { display: flex; gap: 28px; font-size: 0.95rem; color: var(--muted); }
+.nav-links a { text-decoration: none; }
+.nav-links a:hover { color: var(--ink); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font: 600 1rem var(--f-body); border: 1px solid transparent; border-radius: 8px; padding: 12px 22px; cursor: pointer; text-decoration: none; }
+.btn-primary { background: var(--accent); color: var(--on-accent); }
+.btn-primary:hover { filter: brightness(1.1); }
+.btn-ghost { border-color: var(--line); background: transparent; color: var(--ink); }
+.btn-ghost:hover { border-color: var(--accent); }
+.btn-sm { padding: 8px 16px; font-size: 0.9rem; }
+
+/* hero */
+.hero { padding-block: 48px 80px; }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 48px; align-items: center; }
+.eyebrow { font-family: var(--f-mono); font-size: 0.8rem; letter-spacing: 0.14em; color: var(--accent); direction: ltr; text-align: right; margin-bottom: 16px; text-transform: uppercase; }
+.hero h1 { font-size: clamp(2rem, 4.6vw, 3.3rem); font-weight: 700; }
+.hero h1 em { font-style: normal; color: var(--accent); }
+.lead { color: var(--muted); font-size: 1.1rem; max-width: 52ch; margin-top: 20px; }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.hero-logo { width: 100%; max-width: 440px; aspect-ratio: 1; height: auto; border-radius: 50%; display: block; margin: 0 auto; box-shadow: 0 0 70px var(--glow); }
+
+/* section heads */
+section { border-top: 1px solid var(--line); }
+.sec-head { max-width: 60ch; }
+.sec-head h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.sec-head p { color: var(--muted); margin-top: 12px; }
+.intro { padding-block: 64px 40px; }
+
+/* service sections */
+.svc-sec { padding-block: 64px; }
+.svc-sec.alt { background: var(--surface); }
+.svc-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: center; }
+.svc-sec.flip .svc-text { order: 2; }
+.dir { font-family: var(--f-mono); font-size: 0.85rem; color: var(--accent); direction: ltr; text-align: right; margin-bottom: 12px; }
+.svc-text h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); }
+.svc-text .ar { display: block; font-family: var(--f-body); font-size: 1.05rem; font-weight: 500; color: var(--muted); margin-top: 6px; }
+.svc-text p.desc { color: var(--muted); margin-top: 18px; max-width: 48ch; }
+.svc-text .btn { margin-top: 26px; }
+.feat { list-style: none; margin: 0; padding: 8px 24px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); min-width: 0; }
+.svc-sec.alt .feat { background: var(--bg); }
+.feat li { display: flex; align-items: baseline; gap: 14px; padding-block: 16px; border-bottom: 1px solid var(--line); }
+.feat li:last-child { border-bottom: 0; }
+.feat li::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 2px; background: var(--accent); transform: translateY(-1px); }
+
+/* process */
+.process { padding-block: 72px; }
+.steps { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; counter-reset: step; }
+.steps li { counter-increment: step; border-top: 2px solid var(--line); padding-top: 18px; min-width: 0; }
+.steps li::before { content: "0" counter(step); display: block; font-family: var(--f-mono); font-size: 0.85rem; color: var(--accent); margin-bottom: 10px; direction: ltr; text-align: right; }
+.steps h3 { font-size: 1.15rem; }
+.steps p { color: var(--muted); margin-top: 8px; font-size: 0.95rem; }
+
+/* contact */
+.contact { padding-block: 72px; }
+.contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 48px; }
+.channels { list-style: none; margin: 28px 0 0; padding: 0; display: grid; gap: 18px; }
+.channels li { display: flex; flex-direction: column; }
+.channels .lbl { font-size: 0.85rem; color: var(--muted); }
+.channels a.val { font-family: var(--f-mono); font-size: 0.95rem; direction: ltr; text-align: right; text-decoration: none; overflow-wrap: anywhere; user-select: all; }
+.channels a.val:hover { color: var(--accent); }
+.form { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 24px; display: grid; gap: 16px; min-width: 0; }
+.field { display: grid; gap: 6px; }
+.field label { font-weight: 600; font-size: 0.92rem; }
+.field input, .field select, .field textarea { font: 400 1rem var(--f-body); color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; width: 100%; }
+.field textarea { min-height: 110px; resize: vertical; }
+.out { display: none; border: 1px dashed var(--accent); background: var(--tint); border-radius: 8px; padding: 14px; gap: 12px; }
+.out.show { display: grid; }
+.out pre { margin: 0; white-space: pre-wrap; font: 400 0.9rem/1.7 var(--f-body); }
+.out .row { display: flex; flex-wrap: wrap; gap: 8px; }
+.err { color: #b3261e; font-size: 0.88rem; min-height: 1.2em; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .err { color: #ff8a80; } }
+:root[data-theme="dark"] .err { color: #ff8a80; }
+
+footer { border-top: 1px solid var(--line); padding-block: 28px; color: var(--muted); font-size: 0.9rem; }
+.foot { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; }
+
+@media (max-width: 860px) {
+  .hero-grid, .contact-grid, .svc-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .hero-logo { max-width: 300px; order: -1; }
+  .svc-sec.flip .svc-text { order: 0; }
+  .nav-links { display: none; }
+  .svc-sec, .process, .contact { padding-block: 52px; }
+  .hero { padding-block: 24px 56px; }
+}
+</style>
+
+<div class="page" dir="rtl" lang="ar">
+  <header class="wrap">
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <a class="logo" href="#top"><img src="logo-120.webp" width="40" height="40" alt="شعار CodeCraft">CodeCraft</a>
+      <div class="nav-links">
+        <a href="#services">خدماتنا</a>
+        <a href="#process">طريقة عملنا</a>
+        <a href="#contact">تواصل معنا</a>
+      </div>
+      <a class="btn btn-primary btn-sm" href="#contact">Get Started</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="wrap hero">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">Develop · Innovate · Grow</p>
+          <h1>حلول برمجية تحوّل فكرتك إلى <em>منتج رقمي</em> يعمل فعلًا</h1>
+          <p class="lead">CodeCraft Software Solutions. نبني المواقع والتطبيقات والمتاجر الإلكترونية والأنظمة المخصصة، من أول رسم للفكرة حتى يوم الإطلاق وما بعده.</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#contact">Get Started</a>
+            <a class="btn btn-ghost" href="#services">خدماتنا</a>
+          </div>
+        </div>
+        <!-- <img class="hero-logo" src="logo-720.webp" width="720" height="720" alt="شعار CodeCraft Software Solutions"> -->
+      </div>
+    </div>
+
+    <section id="services">
+      <div class="wrap intro">
+        <div class="sec-head">
+          <h2>خدماتنا</h2>
+          <p>خمس خدمات تغطي المنتج كله، من التصميم إلى الكود إلى البيع.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="svc-sec" id="web">
+      <div class="wrap svc-grid">
+        <div class="svc-text">
+          <p class="dir">/web</p>
+          <h2>Web Development<span class="ar">تطوير المواقع</span></h2>
+          <p class="desc">مواقع سريعة ومتجاوبة مع كل الشاشات، مبنية لتظهر جيدًا في نتائج البحث وتخدم هدف نشاطك.</p>
+          <a class="btn btn-primary" href="#contact" data-service="موقع إلكتروني">اطلب هذه الخدمة</a>
+        </div>
+        <ul class="feat">
+          <li>مواقع تعريفية وصفحات هبوط</li>
+          <li>تصميم متجاوب مع الموبايل والتابلت</li>
+          <li>أساسيات SEO وسرعة تحميل عالية</li>
+          <li>لوحة تحكم لتعديل المحتوى بنفسك</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="svc-sec alt flip" id="mobile">
+      <div class="wrap svc-grid">
+        <div class="svc-text">
+          <p class="dir">/mobile</p>
+          <h2>Mobile App Development<span class="ar">تطوير تطبيقات الموبايل</span></h2>
+          <p class="desc">تطبيقات أندرويد وiOS بتجربة سلسة وأداء ثابت، مرتبطة بقاعدة بيانات وAPI خاصة بمشروعك.</p>
+          <a class="btn btn-primary" href="#contact" data-service="تطبيق موبايل">اطلب هذه الخدمة</a>
+        </div>
+        <ul class="feat">
+          <li>تطبيقات أندرويد وiOS</li>
+          <li>ربط مع API وقواعد بيانات</li>
+          <li>إشعارات فورية وتسجيل دخول آمن</li>
+          <li>رفع التطبيق على المتاجر ومتابعة التحديثات</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="svc-sec" id="custom">
+      <div class="wrap svc-grid">
+        <div class="svc-text">
+          <p class="dir">/custom</p>
+          <h2>Custom Software<span class="ar">برمجيات مخصصة</span></h2>
+          <p class="desc">أنظمة تُبنى حول طريقة عملك بدل أن تغيّر عملك ليناسب برنامجًا جاهزًا.</p>
+          <a class="btn btn-primary" href="#contact" data-service="برنامج مخصص">اطلب هذه الخدمة</a>
+        </div>
+        <ul class="feat">
+          <li>أنظمة حجوزات ومخازن وفواتير</li>
+          <li>لوحات تحكم وتقارير</li>
+          <li>صلاحيات مختلفة لكل مستخدم</li>
+          <li>ربط مع أنظمة وخدمات أخرى</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="svc-sec alt flip" id="uiux">
+      <div class="wrap svc-grid">
+        <div class="svc-text">
+          <p class="dir">/ui-ux</p>
+          <h2>UI/UX Design<span class="ar">تصميم الواجهات وتجربة المستخدم</span></h2>
+          <p class="desc">واجهات واضحة وسهلة، مبنية على كيف يستخدم الناس المنتج فعلًا وليس على الذوق فقط.</p>
+          <a class="btn btn-primary" href="#contact" data-service="تصميم UI/UX">اطلب هذه الخدمة</a>
+        </div>
+        <ul class="feat">
+          <li>تحليل المستخدم ورحلة الاستخدام</li>
+          <li>Wireframes وتصميم الشاشات</li>
+          <li>نماذج تفاعلية Prototype قبل البرمجة</li>
+          <li>نظام تصميم موحد للألوان والخطوط والمكونات</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="svc-sec" id="ecommerce">
+      <div class="wrap svc-grid">
+        <div class="svc-text">
+          <p class="dir">/ecommerce</p>
+          <h2>E-commerce Solutions<span class="ar">حلول المتاجر الإلكترونية</span></h2>
+          <p class="desc">متجر جاهز للبيع من اليوم الأول، بتجربة شراء بسيطة وإدارة سهلة للمنتجات والطلبات.</p>
+          <a class="btn btn-primary" href="#contact" data-service="متجر إلكتروني">اطلب هذه الخدمة</a>
+        </div>
+        <ul class="feat">
+          <li>كتالوج منتجات وتصنيفات وبحث</li>
+          <li>سلة شراء وطرق دفع متعددة</li>
+          <li>إدارة الطلبات والمخزون</li>
+          <li>ربط مع شركات الشحن</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="process" id="process">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>طريقة عملنا</h2>
+          <p>أربع مراحل واضحة، وتعرف في كل مرحلة أين وصل مشروعك.</p>
+        </div>
+        <ol class="steps">
+          <li><h3>الاستكشاف</h3><p>نفهم فكرتك وهدفك وجمهورك، ونحدد نطاق العمل والوقت المتوقع.</p></li>
+          <li><h3>التصميم</h3><p>نعرض عليك الشاشات والنماذج التفاعلية لتوافق عليها قبل كتابة الكود.</p></li>
+          <li><h3>التطوير</h3><p>نبني على مراحل قصيرة، ونعرض عليك التقدم بشكل منتظم.</p></li>
+          <li><h3>الإطلاق والدعم</h3><p>نطلق المشروع ونتابع أداءه ونصلح ونحسّن بعد الإطلاق.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <div class="sec-head">
+            <h2>تواصل معنا</h2>
+            <p>احكِ لنا عن فكرتك. نرد بخطوة أولى واضحة وتقدير للوقت.</p>
+          </div>
+          <ul class="channels">
+            <li><span class="lbl">WhatsApp</span><a class="val" href="https://wa.me/201283847025" target="_blank" rel="noopener">+20 128 384 7025</a></li>
+            <li><span class="lbl">البريد الإلكتروني</span><a class="val" href="mailto:codecraftsoftwaresolutions@gmail.com">codecraftsoftwaresolutions@gmail.com</a></li>
+          </ul>
+        </div>
+        <form class="form" id="contact-form" novalidate>
+          <div class="field"><label for="f-name">الاسم</label><input id="f-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="f-type">نوع المشروع</label>
+            <select id="f-type" name="type">
+              <option>موقع إلكتروني</option>
+              <option>تطبيق موبايل</option>
+              <option>برنامج مخصص</option>
+              <option>تصميم UI/UX</option>
+              <option>متجر إلكتروني</option>
+            </select>
+          </div>
+          <div class="field"><label for="f-msg">تفاصيل المشروع</label><textarea id="f-msg" name="msg" required></textarea></div>
+          <p class="err" id="f-err" role="alert"></p>
+          <button class="btn btn-primary" type="submit">جهّز الرسالة</button>
+          <div class="out" id="out">
+            <pre id="out-text"></pre>
+            <div class="row">
+              <a class="btn btn-primary btn-sm" id="wa" href="#" target="_blank" rel="noopener">أرسلها على واتساب</a>
+              <button class="btn btn-ghost btn-sm" type="button" id="copy">نسخ النص</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <a class="logo" href="#top"><img src="logo-120.webp" width="40" height="40" alt="شعار CodeCraft">CodeCraft</a>
+      <span>© <span id="yr">2026</span> CodeCraft Software Solutions. جميع الحقوق محفوظة.</span>
+    </div>
+  </footer>
+</div>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"CodeCraft Software Solutions","email":"codecraftsoftwaresolutions@gmail.com","telephone":"+201283847025","description":"حلول برمجية: مواقع، تطبيقات موبايل، برمجيات مخصصة، UI/UX، ومتاجر إلكترونية."}</script>
+<script>
+(function () {
+  var WHATSAPP_NUMBER = "201283847025";
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  var form = document.getElementById('contact-form');
+  var err = document.getElementById('f-err');
+  var out = document.getElementById('out');
+  var outText = document.getElementById('out-text');
+  var wa = document.getElementById('wa');
+  var sel = document.getElementById('f-type');
+  Array.prototype.forEach.call(document.querySelectorAll('[data-service]'), function (a) {
+    a.addEventListener('click', function () { sel.value = a.getAttribute('data-service'); });
+  });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = document.getElementById('f-name').value.trim();
+    var type = sel.value;
+    var msg = document.getElementById('f-msg').value.trim();
+    if (!name || !msg) { err.textContent = 'اكتب اسمك وتفاصيل المشروع أولًا.'; out.classList.remove('show'); return; }
+    err.textContent = '';
+    var text = 'مرحبًا CodeCraft، أنا ' + name + '.\nنوع المشروع: ' + type + '\n' + msg;
+    outText.textContent = text;
+    wa.href = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(text);
+    out.classList.add('show');
+  });
+  function selectText() {
+    var r = document.createRange(); r.selectNodeContents(outText);
+    var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+  }
+  document.getElementById('copy').addEventListener('click', function (ev) {
+    var btn = ev.currentTarget;
+    function done() { btn.textContent = 'تم النسخ'; setTimeout(function () { btn.textContent = 'نسخ النص'; }, 1800); }
+    try { navigator.clipboard.writeText(outText.textContent).then(done, selectText); } catch (x) { selectText(); }
+  });
+})();
+</script>
+
+</body></html>
